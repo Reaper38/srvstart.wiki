@@ -1,0 +1,1 @@
+Initial logger page
